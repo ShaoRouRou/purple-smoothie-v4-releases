@@ -3,6 +3,33 @@
   <channel>
     <title>Smoothie 字幕工具</title>
     <item>
+      <title>Smoothie 字幕工具 4.3.4</title>
+      <pubDate>Tue, 22 Dec 2026 15:47:06 +0800</pubDate>
+      <sparkle:version>12</sparkle:version>
+      <sparkle:shortVersionString>4.3.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="plain-text"><![CDATA[本版可以暫停後接著轉、一次加入整個資料夾，檢查報告會標出可能聽錯的地方，並新增液態玻璃外觀。
+
+・新增：暫停後接著轉
+　按「繼續」會從停下的地方接著轉，不再從頭開始。
+
+・新增：一次加入整個資料夾
+　拖入或選擇資料夾，裡面的影音檔會照檔名順序排好，其他檔案自動略過。
+
+・新增：標出可能聽錯的地方
+　檢查報告會列出辨識時沒把握的句子。列出的不一定都錯，其他句子也不保證都對。
+
+・新增：剩餘時間與完成提醒
+　轉錄中顯示約剩幾分鐘，Mac 不會自動睡眠，轉完有響聲提醒。
+
+・新增：液態玻璃外觀與更多主題色
+　macOS 26 以上可在設定的「一般」開啟液態玻璃，預設維持標準外觀。也能自訂顏色，或用外觀小面板快速切換。
+
+・改善：記憶體與安全性
+　檢查模型時使用的記憶體大幅減少，並修正更新元件的安全漏洞。]]></description>
+      <enclosure url="https://github.com/ShaoRouRou/purple-smoothie-v4-releases/releases/download/v4.3.4/Smoothie-Subtitle-Tool-4.3.4-update.zip" length="6503031" type="application/octet-stream" sparkle:edSignature="GZ1MPkKnZzsbrtxa24zjUR2koyNhLfnc5OfRW6KeK/y97HwpXFnnnHwlYveqaerEWk/WuqzctsIG4CXJjEJXCA=="></enclosure>
+    </item>
+    <item>
       <title>Smoothie 字幕工具 4.3.3</title>
       <pubDate>Tue, 08 Dec 2026 04:59:47 +0800</pubDate>
       <sparkle:version>11</sparkle:version>
@@ -20,24 +47,9 @@
 　同一句字幕只列一次，說明改為中文。]]></description>
       <enclosure url="https://github.com/ShaoRouRou/purple-smoothie-v4-releases/releases/download/v4.3.3/Smoothie-Subtitle-Tool-4.3.3-update.zip" length="6691482" type="application/octet-stream" sparkle:edSignature="bC+WDihS9jF06Nt1Hydmwc6MGwPMEE9dCl+E2uaedAPsNfLEoWuS7mMZLFN9rjZaGOmD5le+KJRgOTJZvCP4Cw=="></enclosure>
     </item>
-    <item>
-      <title>Smoothie 字幕工具 4.3.2</title>
-      <pubDate>Sat, 21 Nov 2026 16:14:00 +0800</pubDate>
-      <sparkle:version>10</sparkle:version>
-      <sparkle:shortVersionString>4.3.2</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <description sparkle:format="plain-text"><![CDATA[本版新增 VTT 字幕輸出，並修正「完成後在 Finder 中顯示」沒有作用的問題。
-
-・新增：VTT 字幕輸出
-　輸出格式改為 SRT、TXT、VTT 三個勾選項目，可自由組合；未勾選任何格式時，開始轉錄前會提醒選擇。
-
-・修正：完成後在 Finder 中顯示
-　開啟此選項後，轉錄完成會自動開啟輸出資料夾並選取字幕檔；轉錄進行中變更此選項，也會在完成時套用。]]></description>
-      <enclosure url="https://github.com/ShaoRouRou/purple-smoothie-v4-releases/releases/download/v4.3.2/Smoothie-Subtitle-Tool-4.3.2-update.zip" length="6046509" type="application/octet-stream" sparkle:edSignature="G9EJlmrxGI8t5nqTrEzlBOStaxGomuBhARJVRcS/HDwTxOIgLUmK3YSApEl+J+BzEHYW57QC+adSGikEDrsuAA=="></enclosure>
-    </item>
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: 0LPYsUVAhRwitu7gKnDDuDxYJScQTCN2owg2NQ6osymoeNmkkaLuSPoeeMmSj1D0QHf6jEOf8f+tK/L4bBEUBA==
-length: 2641
+edSignature: wORzcP6xS/o4S8hi58IZD7wGC/Tp5RdZK9OIjlghO1oVrsimJmVOatVc2xtkDaPcOBLjVm8MnhooZoKu6PRnDg==
+length: 3179
 -->
