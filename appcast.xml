@@ -3,6 +3,33 @@
   <channel>
     <title>Smoothie 字幕工具</title>
     <item>
+      <title>Smoothie 字幕工具 4.3.5</title>
+      <pubDate>Fri, 25 Dec 2026 19:36:12 +0800</pubDate>
+      <sparkle:version>13</sparkle:version>
+      <sparkle:shortVersionString>4.3.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="plain-text"><![CDATA[本版換上新版面，可以從 Finder 直接開始轉錄，並讓暫停、睡眠與磁碟空間不足時的接續更可靠。
+
+・新增：從 Finder 直接開始
+　對影片按右鍵，在「服務」選「用 Smoothie 轉成字幕」，或把影片拖到 Dock 圖示。影片在「下載項目」時，macOS 可能會先問你是否允許取用。
+
+・新增：搜尋、拷貝與拖出字幕
+　可以搜尋歷史紀錄，也能直接拷貝或拖出字幕檔。轉錄過的檔案會標出來。
+
+・新增：每完成一個檔案就通知
+　在設定的「一般」開啟，預設關閉。通知可以直接在 Finder 中顯示字幕。
+
+・新增：語言選錯時先問你
+　影片聽起來和選的語言不同時，開始前會先問。可在設定關閉。
+
+・改善：新版面、圖示與模型下載
+　版面重新設計，Dock 圖示會跟著主題色。沒有模型時一鍵下載，斷線會接著下載，完成後自動開始轉錄。
+
+・修正：接續更可靠
+　Mac 睡眠後會自動接著轉，意外關閉最多少約 30 秒的進度，磁碟滿時也能暫停。同時更新了更新元件的安全修正。]]></description>
+      <enclosure url="https://github.com/ShaoRouRou/purple-smoothie-v4-releases/releases/download/v4.3.5/Smoothie-Subtitle-Tool-4.3.5-update.zip" length="6844922" type="application/octet-stream" sparkle:edSignature="jSPCcBHA9Xq2XbiaDj4Tsfsq4+5bZUge0wVHhia+X0/Y8Z9gWBpXMka5XgzC8U+ZrzL120PU4ZZR0GlmbsGSAA=="></enclosure>
+    </item>
+    <item>
       <title>Smoothie 字幕工具 4.3.4</title>
       <pubDate>Tue, 22 Dec 2026 15:47:06 +0800</pubDate>
       <sparkle:version>12</sparkle:version>
@@ -29,27 +56,9 @@
 　檢查模型時使用的記憶體大幅減少，並修正更新元件的安全漏洞。]]></description>
       <enclosure url="https://github.com/ShaoRouRou/purple-smoothie-v4-releases/releases/download/v4.3.4/Smoothie-Subtitle-Tool-4.3.4-update.zip" length="6503031" type="application/octet-stream" sparkle:edSignature="GZ1MPkKnZzsbrtxa24zjUR2koyNhLfnc5OfRW6KeK/y97HwpXFnnnHwlYveqaerEWk/WuqzctsIG4CXJjEJXCA=="></enclosure>
     </item>
-    <item>
-      <title>Smoothie 字幕工具 4.3.3</title>
-      <pubDate>Tue, 08 Dec 2026 04:59:47 +0800</pubDate>
-      <sparkle:version>11</sparkle:version>
-      <sparkle:shortVersionString>4.3.3</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <description sparkle:format="plain-text"><![CDATA[本版更新辨識引擎，中文字幕會保留時間、數字範圍、金額與溫度等符號，檢查報告也更容易閱讀。
-
-・改善：辨識引擎更新
-　韓文辨識更準確，中文、英文、日文維持原本的品質。
-
-・改善：中文字幕保留常用符號
-　時間（10:30）、數字範圍（3-5）、日期、版本號、金額（$100）、溫度（25°C）與 R&D 這類詞，不再被刪掉符號；詞彙表裡含符號的詞照原樣輸出。
-
-・改善：檢查報告更好讀
-　同一句字幕只列一次，說明改為中文。]]></description>
-      <enclosure url="https://github.com/ShaoRouRou/purple-smoothie-v4-releases/releases/download/v4.3.3/Smoothie-Subtitle-Tool-4.3.3-update.zip" length="6691482" type="application/octet-stream" sparkle:edSignature="bC+WDihS9jF06Nt1Hydmwc6MGwPMEE9dCl+E2uaedAPsNfLEoWuS7mMZLFN9rjZaGOmD5le+KJRgOTJZvCP4Cw=="></enclosure>
-    </item>
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: wORzcP6xS/o4S8hi58IZD7wGC/Tp5RdZK9OIjlghO1oVrsimJmVOatVc2xtkDaPcOBLjVm8MnhooZoKu6PRnDg==
-length: 3179
+edSignature: ckAOTmb5fOSVdJEeQK6GoYAQdNQvXR6POiEwzuza0qLDhd7KQ04/jHu2UsYpybdhno4BU+ikK43lwpTUOZ+EAA==
+length: 3750
 -->
