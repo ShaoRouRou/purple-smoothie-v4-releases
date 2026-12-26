@@ -3,6 +3,27 @@
   <channel>
     <title>Smoothie 字幕工具</title>
     <item>
+      <title>Smoothie 字幕工具 4.3.6</title>
+      <pubDate>Sat, 26 Dec 2026 20:57:07 +0800</pubDate>
+      <sparkle:version>14</sparkle:version>
+      <sparkle:shortVersionString>4.3.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="plain-text"><![CDATA[本版修正「轉錄過」的標示、預估時間與意外關閉後的耗時，並減少不必要的詢問。
+
+・修正：「轉錄過」看影片內容，不只看檔名
+　同名的不同影片不會再被標示，改過檔名的同一支影片也認得出來。
+
+・改善：預估時間更準
+　有沒有開「仔細辨識」會分開估算。第一次用某一種時先不顯示預估，轉完一支後就會有。
+
+・修正：意外關閉後保留已耗時
+　重新打開後，已耗時會從最後一次存檔的時間接著算，不再從 0 開始。
+
+・修正：噪音不再被當成英文
+　只下載中文模型時，風聲這類噪音不會再跳出是不是英文的詢問。]]></description>
+      <enclosure url="https://github.com/ShaoRouRou/purple-smoothie-v4-releases/releases/download/v4.3.6/Smoothie-Subtitle-Tool-4.3.6-update.zip" length="6858352" type="application/octet-stream" sparkle:edSignature="L9jJsnTV5taSgQ2KF+i1h2wM+fj46qqgPdSLPDHIbJNe+6rlhLgs9nur3TQiR66zcfaPRXdd+mQjutaYXNZVBQ=="></enclosure>
+    </item>
+    <item>
       <title>Smoothie 字幕工具 4.3.5</title>
       <pubDate>Fri, 25 Dec 2026 19:36:12 +0800</pubDate>
       <sparkle:version>13</sparkle:version>
@@ -29,36 +50,9 @@
 　Mac 睡眠後會自動接著轉，意外關閉最多少約 30 秒的進度，磁碟滿時也能暫停。同時更新了更新元件的安全修正。]]></description>
       <enclosure url="https://github.com/ShaoRouRou/purple-smoothie-v4-releases/releases/download/v4.3.5/Smoothie-Subtitle-Tool-4.3.5-update.zip" length="6844922" type="application/octet-stream" sparkle:edSignature="jSPCcBHA9Xq2XbiaDj4Tsfsq4+5bZUge0wVHhia+X0/Y8Z9gWBpXMka5XgzC8U+ZrzL120PU4ZZR0GlmbsGSAA=="></enclosure>
     </item>
-    <item>
-      <title>Smoothie 字幕工具 4.3.4</title>
-      <pubDate>Tue, 22 Dec 2026 15:47:06 +0800</pubDate>
-      <sparkle:version>12</sparkle:version>
-      <sparkle:shortVersionString>4.3.4</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <description sparkle:format="plain-text"><![CDATA[本版可以暫停後接著轉、一次加入整個資料夾，檢查報告會標出可能聽錯的地方，並新增液態玻璃外觀。
-
-・新增：暫停後接著轉
-　按「繼續」會從停下的地方接著轉，不再從頭開始。
-
-・新增：一次加入整個資料夾
-　拖入或選擇資料夾，裡面的影音檔會照檔名順序排好，其他檔案自動略過。
-
-・新增：標出可能聽錯的地方
-　檢查報告會列出辨識時沒把握的句子。列出的不一定都錯，其他句子也不保證都對。
-
-・新增：剩餘時間與完成提醒
-　轉錄中顯示約剩幾分鐘，Mac 不會自動睡眠，轉完有響聲提醒。
-
-・新增：液態玻璃外觀與更多主題色
-　macOS 26 以上可在設定的「一般」開啟液態玻璃，預設維持標準外觀。也能自訂顏色，或用外觀小面板快速切換。
-
-・改善：記憶體與安全性
-　檢查模型時使用的記憶體大幅減少，並修正更新元件的安全漏洞。]]></description>
-      <enclosure url="https://github.com/ShaoRouRou/purple-smoothie-v4-releases/releases/download/v4.3.4/Smoothie-Subtitle-Tool-4.3.4-update.zip" length="6503031" type="application/octet-stream" sparkle:edSignature="GZ1MPkKnZzsbrtxa24zjUR2koyNhLfnc5OfRW6KeK/y97HwpXFnnnHwlYveqaerEWk/WuqzctsIG4CXJjEJXCA=="></enclosure>
-    </item>
   </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: ckAOTmb5fOSVdJEeQK6GoYAQdNQvXR6POiEwzuza0qLDhd7KQ04/jHu2UsYpybdhno4BU+ikK43lwpTUOZ+EAA==
-length: 3750
+edSignature: W6e2Azkb3u0nWWHG0S4lcfNPv4PDr66TgxijOLByTJsF1HbUOebMfUDrhWiUAL5nZq3NicCMmVx29fMpQNQKAg==
+length: 3449
 -->
